@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IT・プログラミング技術＆製品誕生史アーカイブ — COMPUTING CHRONICLE (1837–2026)</title>
+    <meta
+      name="description"
+      content="解析機関・トランジスタ・UNIX・C言語・インターネット・Linux・iPhone・クラウド・Docker・生成AIまで。IT・プログラミング技術と歴史的製品ができるまでの軌跡を、年表・製品誕生ストーリー・言語進化ラボ・技術地層・歴史クイズで体系的に解説するWebアーカイブ。"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="IT・プログラミング技術＆製品誕生史アーカイブ — COMPUTING CHRONICLE" />
+    <meta
+      property="og:description"
+      content="計算機の黎明から生成AI・自律エージェントまで。技術と製品が生まれるまでの制約・試作・突破口を辿るインタラクティブ歴史図鑑。"
+    />
+    <meta property="og:url" content="https://pg-darksan.github.io/it-history-chronicle/" />
+    <meta property="og:image" content="https://pg-darksan.github.io/it-history-chronicle/assets/og-cover.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- Sticky Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-link" aria-label="COMPUTING CHRONICLE トップへ">
+          <span class="brand-mark" aria-hidden="true">01</span>
+          <span class="brand-text">
+            <span class="brand-title">IT・技術＆製品誕生史</span>
+            <span class="brand-sub">COMPUTING CHRONICLE 1837–2026</span>
+          </span>
+        </a>
+
+        <nav class="main-nav" id="main-nav" aria-label="主要ナビゲーション">
+          <a href="#timeline">時代年表</a>
+          <a href="#product-genesis">製品ができるまで</a>
+          <a href="#languages">言語の系譜</a>
+          <a href="#tech-strata">技術の地層</a>
+          <a href="#history-quiz">歴史クイズ</a>
+          <a href="#visitor-counter">来客数</a>
+        </nav>
+
+        <div class="header-utilities">
+          <a
+            href="#visitor-counter"
+            class="header-counter"
+            id="header-counter-link"
+            title="リアルタイム来客数カウンターへ移動"
+          >
+            <span class="header-counter-label">来客</span>
+            <span class="header-counter-num tabular" id="header-visitor-count">---</span>
+          </a>
+
+          <a
+            href="https://hisator-notebook.com/"
+            target="_blank"
+            rel="noopener noreferrer sponsored"
+            class="header-pr"
+            id="header-hisator-pr"
+            title="PR広告：HisatorNotebook 公式サイトへ"
+          >
+            <picture>
+              <source srcset="./assets/hisator-logo.webp" type="image/webp" />
+              <img
+                src="./assets/hisator-logo.png"
+                alt="HisatorNotebook"
+                class="header-pr-icon"
+                width="20"
+                height="20"
+              />
+            </picture>
+            <span class="pr-tag">PR</span>
+            <span class="header-pr-name">HisatorNotebook</span>
+          </a>
+
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobile-menu-btn"
+            aria-label="メニューを開く"
+            aria-expanded="false"
+            aria-controls="main-nav"
+          >
+            ☰
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero Section -->
+      <section class="hero" aria-label="イントロダクション">
+        <div class="container">
+          <div class="hero-grid">
+            <div>
+              <p class="hero-kicker">ARCHIVAL MONOGRAPH · 1837 — 2026</p>
+              <h1 class="hero-title">計算機から生成AIまで。<br />技術と製品が生まれるまでの物語。</h1>
+              <p class="hero-lead">
+                私たちが毎日触れるスマートフォン、Web、プログラミング言語、そしてAIは、ある日突然完成したわけではありません。
+                ハードウェアの物理的制約、プロジェクトの挫折、わずか10日間の試作、無償公開という決断——。
+                190年にわたる<strong>IT・プログラミング技術の進化</strong>と<strong>名作製品が誕生するまでの舞台裏</strong>を、年表・開発ストーリー・コード比較で体系的に紐解くアーカイブです。
+              </p>
+              <div class="hero-actions">
+                <a href="#timeline" class="btn btn-primary" id="hero-cta-timeline">時代年表を探索する</a>
+                <a href="#product-genesis" class="btn btn-secondary" id="hero-cta-genesis">12大製品の誕生秘話を読む</a>
+              </div>
+            </div>
+
+            <figure class="hero-figure">
+              <picture>
+                <source srcset="./assets/hero-computing.webp" type="image/webp" />
+                <img
+                  src="./assets/hero-computing.jpg"
+                  alt="解析機関の歯車から真空管、パンチカード、シリコンウェハ、初期パーソナルコンピュータ、光ファイバー、現代AIチップへ至る計算機進化のイラスト"
+                  width="1200"
+                  height="675"
+                  fetchpriority="high"
+                />
+              </picture>
+              <figcaption class="hero-caption">
+                <span>FIG. 01 — 機械式計算機からシリコン・ネットワーク・AIチップまでの連続的進化</span>
+                <span class="tabular">1837 → 2026</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="hero-metrics" aria-label="アーカイブ収録データ概要">
+            <div class="metric-item">
+              <div class="metric-label">収録マイルストーン</div>
+              <div class="metric-val tabular">46</div>
+              <div class="metric-sub">7時代・6技術分野を体系収録</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-label">製品誕生ストーリー</div>
+              <div class="metric-val tabular">12</div>
+              <div class="metric-sub">発端→試作→突破口→公開の4段階</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-label">プログラミング言語比較</div>
+              <div class="metric-val tabular">18</div>
+              <div class="metric-sub">3大系譜＆6言語コード進化ラボ</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-label">累計来客数（リアルタイム）</div>
+              <div class="metric-val metric-val-accent tabular" id="hero-visitor-count">---</div>
+              <div class="metric-sub">GitHub Pages 全訪問者カウント</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 1: Interactive Era & Milestone Timeline -->
+      <section class="archive-section" id="timeline" aria-labelledby="timeline-heading">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-num">CHAPTER 01 / TIMELINE ARCHIVE</span>
+              <h2 class="section-title" id="timeline-heading">時代別 IT・プログラミング技術年表</h2>
+              <p class="section-desc">
+                時代・分野・キーワードで絞り込み、各カードをクリックすると「当時の課題」「誕生の突破口」「現代への影響」「関連技術への連鎖」を詳しく読めます。
+              </p>
+            </div>
+          </div>
+
+          <div class="era-tabs" id="era-tabs" role="group" aria-label="時代フィルタ"></div>
+
+          <div class="filter-toolbar">
+            <div class="category-filters" id="category-filters" role="group" aria-label="分野フィルタ"></div>
+            <div class="search-controls">
+              <label for="timeline-search" class="sr-only">キーワード検索</label>
+              <input
+                type="search"
+                id="timeline-search"
+                class="search-input"
+                placeholder="技術名・人物・製品名で検索（例: UNIX, GPU, 1995）"
+                autocomplete="off"
+              />
+              <button type="button" class="bookmark-filter-btn" id="bookmark-filter-btn" aria-pressed="false">
+                ★ しおり (<span class="tabular" id="bookmark-count-badge">0</span>)
+              </button>
+            </div>
+          </div>
+
+          <div class="results-meta">
+            <div id="results-count" aria-live="polite">読み込み中...</div>
+            <button type="button" class="reset-link" id="reset-filters-btn">条件をすべてリセット</button>
+          </div>
+
+          <div class="timeline-grid" id="timeline-grid"></div>
+        </div>
+      </section>
+
+      <!-- Section 2: Product Genesis Stories -->
+      <section class="archive-section alt-bg" id="product-genesis" aria-labelledby="genesis-heading">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-num">CHAPTER 02 / PRODUCT GENESIS</span>
+              <h2 class="section-title" id="genesis-heading">歴史的製品ができるまでの舞台裏</h2>
+              <p class="section-desc">
+                偉大な製品は最初から完成形だったわけではありません。UNIX、Macintosh、WWW、Linux、JavaScript、Git、AWS、iPhone、Docker、React、VS Code、ChatGPT——それぞれの「発端・試作・突破口・波及」を追体験します。
+              </p>
+            </div>
+          </div>
+
+          <div class="genesis-intro-banner">
+            <picture>
+              <source srcset="./assets/product-workshop.webp" type="image/webp" />
+              <img
+                src="./assets/product-workshop.jpg"
+                alt="青写真、基板プロトタイプ、ノギス、CRTモニタ、フローチャートメモが並ぶエンジニアリング試作デスクのイラスト"
+                class="genesis-intro-img"
+                width="1200"
+                height="675"
+                loading="lazy"
+              />
+            </picture>
+            <div class="genesis-intro-copy">
+              <h3>「技術」が「製品」へ変わる瞬間に共通すること</h3>
+              <p>
+                多くの画期的製品は、<strong>既存の制約への切実な不満</strong>（高すぎる価格、遅すぎるビルド、ツール利用停止の危機）から試作が始まり、<strong>開発者体験やインターフェースの大胆な単純化</strong>を突破口に世界標準へと駆け上がっています。下の12製品から気になるケースを選んで設計の転機を比較してみてください。
+              </p>
+            </div>
+          </div>
+
+          <div class="product-selector" id="product-selector" role="group" aria-label="製品選択"></div>
+          <div class="dossier-panel" id="product-dossier-panel" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- Mid-Page Native Sponsor Banner: HisatorNotebook (PR) -->
+      <aside class="sponsor-section" aria-label="スポンサー広告：HisatorNotebook">
+        <div class="container">
+          <div class="sponsor-card" id="mid-hisator-pr">
+            <div class="sponsor-logo-wrap">
+              <picture>
+                <source srcset="./assets/hisator-logo.webp" type="image/webp" />
+                <img
+                  src="./assets/hisator-logo.png"
+                  alt="HisatorNotebook 公式アイコン"
+                  width="68"
+                  height="68"
+                  loading="lazy"
+                />
+              </picture>
+            </div>
+
+            <div>
+              <div class="sponsor-meta">
+                <span class="pr-tag">PR / SPONSOR</span>
+                <span class="sponsor-kicker">Windows / Android オールインワン AI ワークスペース</span>
+              </div>
+              <h3 class="sponsor-title">技術学習・設計マップ・資料管理を1つに — HisatorNotebook</h3>
+              <p class="sponsor-desc">
+                <strong>HisatorNotebook</strong> は、マインドマップ・ノート・PDF直接書き込み・Office/Markdown編集・広告無し動画学習を1つに統合したオールインワンアプリ。
+                ChatGPT / Gemini / Claude 連携や Claude Code / Codex / Antigravity CLI 統合、4画面分割、さらに <strong>317種の資格試験対策＆CPU/GPU/LLM性能比較</strong> まで搭載し、IT学習や開発ドキュメント整理を強力に加速します。
+              </p>
+            </div>
+
+            <div class="sponsor-cta-col">
+              <a
+                href="https://hisator-notebook.com/"
+                target="_blank"
+                rel="noopener noreferrer sponsored"
+                class="btn btn-primary"
+                id="mid-hisator-cta"
+              >
+                公式サイトを見る →
+              </a>
+              <span class="sponsor-url-note">hisator-notebook.com</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Section 3: Programming Language Lineage & Code Evolution Lab -->
+      <section class="archive-section" id="languages" aria-labelledby="languages-heading">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-num">CHAPTER 03 / LANGUAGE EVOLUTION</span>
+              <h2 class="section-title" id="languages-heading">プログラミング言語の系譜＆コード進化ラボ</h2>
+              <p class="section-desc">
+                機械語の苦痛から解放されるために生まれたFortranやLispから、安全性と並列性を両立するRust・TypeScriptまで。言語の系譜と、同じ処理の書き方の変化を並べて比較できます。
+              </p>
+            </div>
+          </div>
+
+          <div class="lineage-grid" id="lineage-grid"></div>
+
+          <div class="code-lab" aria-label="インタラクティブ・コード進化比較ラボ">
+            <div class="code-lab-header">
+              <div>
+                <span class="section-num" style="color:#e5946e;margin-bottom:3px;">INTERACTIVE CODE STUDIO</span>
+                <h3>同じ課題を2つの時代の言語で並べて比較する</h3>
+              </div>
+              <div class="task-tabs" id="code-task-tabs" role="group" aria-label="比較タスク切替"></div>
+            </div>
+
+            <div class="code-compare-grid">
+              <div class="code-pane">
+                <div class="code-pane-controls">
+                  <label for="code-lang-left" class="sr-only">左ペインの言語を選択</label>
+                  <select id="code-lang-left" class="code-select"></select>
+                  <span class="code-era-tag" id="code-era-left"></span>
+                </div>
+                <pre><code id="code-pre-left"></code></pre>
+                <p class="code-philosophy" id="code-note-left"></p>
+              </div>
+
+              <div class="code-pane">
+                <div class="code-pane-controls">
+                  <label for="code-lang-right" class="sr-only">右ペインの言語を選択</label>
+                  <select id="code-lang-right" class="code-select"></select>
+                  <span class="code-era-tag" id="code-era-right"></span>
+                </div>
+                <pre><code id="code-pre-right"></code></pre>
+                <p class="code-philosophy" id="code-note-right"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: Tech Stack Strata -->
+      <section class="archive-section alt-bg" id="tech-strata" aria-labelledby="strata-heading">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-num">CHAPTER 04 / ANATOMY OF A MODERN PRODUCT</span>
+              <h2 class="section-title" id="strata-heading">現代の「1タップ」を支える7層の技術地層</h2>
+              <p class="section-desc">
+                スマホやPCでボタンを1回押す瞬間、1837年から2026年までに積み上げられたすべての層が連携して動いています。各層をクリックして歴史の繋がりを覗いてみましょう。
+              </p>
+            </div>
+          </div>
+
+          <div class="strata-layout">
+            <div class="strata-stack" id="strata-stack" role="group" aria-label="技術スタック層選択"></div>
+            <div class="strata-detail-card" id="strata-detail" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: Interactive History Quiz -->
+      <section class="archive-section" id="history-quiz" aria-labelledby="quiz-heading">
+        <div class="container">
+          <div class="section-header" style="justify-content:center;text-align:center;">
+            <div>
+              <span class="section-num">CHAPTER 05 / KNOWLEDGE CHECK</span>
+              <h2 class="section-title" id="quiz-heading">IT・プログラミング歴史検定クイズ（全12問）</h2>
+              <p class="section-desc" style="margin-inline:auto;">
+                技術と製品が誕生した意外なエピソードから出題。全問解説付きで計算機史の知識を確かめられます。
+              </p>
+            </div>
+          </div>
+
+          <div class="quiz-shell" id="quiz-shell" aria-live="polite"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Milestone Detail Modal -->
+    <div
+      class="modal-backdrop"
+      id="milestone-modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-heading"
+      hidden
+    >
+      <div class="modal-dialog">
+        <button type="button" class="modal-close" id="modal-close-btn" aria-label="モーダルを閉じる">×</button>
+        <div id="milestone-modal-body"></div>
+      </div>
+    </div>
+
+    <!-- Site Footer: Real-Time Visitor Counter & Sponsor Card -->
+    <footer class="site-footer" id="visitor-counter">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- Real-Time Visitor Counter -->
+          <section class="visitor-counter-panel" aria-label="リアルタイム来客数カウンター">
+            <div class="vc-head">
+              <h2 class="vc-title">リアルタイム来客数カウンター</h2>
+              <div class="vc-status">
+                <span class="vc-dot" id="vc-status-dot" aria-hidden="true"></span>
+                <span id="vc-status-note">集計中...</span>
+              </div>
+            </div>
+
+            <div class="vc-stats">
+              <div class="vc-stat">
+                <div class="vc-k">累計来客数</div>
+                <div class="vc-v vc-v-accent tabular" id="footer-visitor-count">---</div>
+              </div>
+              <div class="vc-stat">
+                <div class="vc-k">本日の来客（JST）</div>
+                <div class="vc-v tabular" id="today-visitor-count">---</div>
+              </div>
+              <div class="vc-stat">
+                <div class="vc-k">あなたの訪問回数</div>
+                <div class="vc-v tabular" id="personal-visit-count">1</div>
+              </div>
+            </div>
+
+            <p class="vc-foot-note">
+              同一セッション内のリロード重複は除外し、全訪問者のアクセスをリアルタイムに集計しています（オフライン時はローカルキャッシュ表示）。
+            </p>
+          </section>
+
+          <!-- Footer Sponsor Card: HisatorNotebook -->
+          <aside class="footer-sponsor-box" aria-label="スポンサー広告：HisatorNotebook">
+            <div class="footer-sponsor-top">
+              <picture>
+                <source srcset="./assets/hisator-logo.webp" type="image/webp" />
+                <img
+                  src="./assets/hisator-logo.png"
+                  alt="HisatorNotebook"
+                  class="footer-sponsor-logo"
+                  width="48"
+                  height="48"
+                  loading="lazy"
+                />
+              </picture>
+              <div>
+                <span class="pr-tag">PR / SPONSOR</span>
+                <h3 class="footer-sponsor-title">HisatorNotebook</h3>
+              </div>
+            </div>
+            <p class="footer-sponsor-desc">
+              マップもノートも動画もAIも1つに。Windows / Android 対応のオールインワン・ワークスペースで、技術メモ・設計図・資格試験対策を直感的に整理できます。
+            </p>
+            <a
+              href="https://hisator-notebook.com/"
+              target="_blank"
+              rel="noopener noreferrer sponsored"
+              class="footer-sponsor-link"
+              id="footer-hisator-cta"
+            >
+              hisator-notebook.com へ →
+            </a>
+          </aside>
+        </div>
+
+        <div class="footer-bottom">
+          <div>
+            © 2026 COMPUTING CHRONICLE — IT・プログラミング技術＆製品誕生史アーカイブ
+          </div>
+          <div>
+            Published on GitHub Pages ·
+            <a href="https://github.com/PG-Darksan/it-history-chronicle" target="_blank" rel="noopener noreferrer">
+              Source Repository
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./data.js"></script>
+    <script src="./counter.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
