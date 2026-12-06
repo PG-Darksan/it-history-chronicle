@@ -170,7 +170,7 @@
     if (list.length === 0) {
       grid.innerHTML = `
         <div class="empty-state">
-          <p>条件に一致する技術マイルストーンが見つかりませんでした。</p>
+          <p>条件に一致する技術マイルストーンは無い</p>
           <button type="button" class="btn btn-secondary" id="empty-reset-btn">フィルタをリセット</button>
         </div>
       `;
