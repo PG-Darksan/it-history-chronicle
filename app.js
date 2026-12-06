@@ -658,9 +658,9 @@
     shell.innerHTML = `
       <div class="quiz-progress-row">
         <span>QUESTION ${state.quizIndex + 1} / ${total}</span>
-        <span>SCORE: ${state.quizScore}</span>
+        <span id="quiz-score-label">SCORE: ${state.quizScore}</span>
       </div>
-      <div class="quiz-bar-track"><div class="quiz-bar-fill" style="width:${progressPct}%"></div></div>
+      <div class="quiz-bar-track"><div class="quiz-bar-fill" id="quiz-bar-fill" style="width:${progressPct}%"></div></div>
       <h3 class="quiz-question">${escapeHtml(q.q)}</h3>
       <div class="quiz-options" id="quiz-options">
         ${q.options
@@ -684,6 +684,8 @@
     const opts = shell.querySelectorAll(".quiz-opt");
     const feedbackEl = document.getElementById("quiz-feedback");
     const nextBtn = document.getElementById("quiz-next-btn");
+    const scoreLabel = document.getElementById("quiz-score-label");
+    const barFill = document.getElementById("quiz-bar-fill");
 
     opts.forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -692,6 +694,9 @@
         const chosen = Number(btn.dataset.optIdx);
         const isCorrect = chosen === q.answer;
         if (isCorrect) state.quizScore += 1;
+
+        if (scoreLabel) scoreLabel.textContent = `SCORE: ${state.quizScore}`;
+        if (barFill) barFill.style.width = `${Math.round(((state.quizIndex + 1) / total) * 100)}%`;
 
         opts.forEach((o, idx) => {
           o.disabled = true;
