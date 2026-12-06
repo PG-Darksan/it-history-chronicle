@@ -2,7 +2,7 @@
 
 解析機関（1837年）からトランジスタ、UNIX・C言語、パーソナルコンピュータ、インターネット・WWW、Linux、クラウド、スマートフォン、コンテナ、そして生成AI・自律エージェント（2026年）まで、**IT・プログラミング技術の進化**と**歴史的製品ができるまでの軌跡**を体系的にまとめた静的Webアーカイブです。
 
-- **公開URL（GitHub Pages）**: https://pg-darksan.github.io/it-history-chronicle/
+- **公開URL（GitHub Pages）**: https://it-history-chronicle.hisator-notebook.com/
 
 ## 主な収録コンテンツ
 

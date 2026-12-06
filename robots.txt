@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://pg-darksan.github.io/it-history-chronicle/
+Sitemap: https://it-history-chronicle.hisator-notebook.com/
